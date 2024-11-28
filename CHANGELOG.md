@@ -3,3 +3,4 @@
 - 2024-11-26: clean up unused imports
 - 2024-11-26: document deployment steps
 - 2024-11-28: update contract compiler
+- 2024-11-28: add .env.example

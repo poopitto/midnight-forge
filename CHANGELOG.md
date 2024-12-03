@@ -5,3 +5,4 @@
 - 2024-11-28: update contract compiler
 - 2024-11-28: add .env.example
 - 2024-12-02: update README with setup instructions
+- 2024-12-03: document deployment steps

@@ -7,3 +7,4 @@
 - 2024-12-02: update README with setup instructions
 - 2024-12-03: document deployment steps
 - 2024-12-07: tweak gas limits in config
+- 2024-12-07: add pinata upload helper

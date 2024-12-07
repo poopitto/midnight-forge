@@ -8,3 +8,4 @@
 - 2024-12-03: document deployment steps
 - 2024-12-07: tweak gas limits in config
 - 2024-12-07: add pinata upload helper
+- 2024-12-07: add batch mint support

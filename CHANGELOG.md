@@ -11,3 +11,4 @@
 - 2024-12-07: add batch mint support
 - 2024-12-24: add collection config
 - 2024-12-24: add pinata upload helper
+- 2024-12-24: add frontend skeleton

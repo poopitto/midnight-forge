@@ -9,3 +9,4 @@
 - 2024-12-07: tweak gas limits in config
 - 2024-12-07: add pinata upload helper
 - 2024-12-07: add batch mint support
+- 2024-12-24: add collection config

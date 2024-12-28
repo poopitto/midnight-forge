@@ -13,3 +13,4 @@
 - 2024-12-24: add pinata upload helper
 - 2024-12-24: add frontend skeleton
 - 2024-12-28: bump dependency versions
+- 2024-12-28: reduce contract size

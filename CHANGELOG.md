@@ -14,3 +14,4 @@
 - 2024-12-24: add frontend skeleton
 - 2024-12-28: bump dependency versions
 - 2024-12-28: reduce contract size
+- 2025-01-07: tweak gas limits in config

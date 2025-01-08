@@ -17,3 +17,4 @@
 - 2025-01-07: tweak gas limits in config
 - 2025-01-07: add security notes
 - 2025-01-08: add .env.example
+- 2025-01-08: document deployment steps

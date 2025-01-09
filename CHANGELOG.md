@@ -19,3 +19,4 @@
 - 2025-01-08: add .env.example
 - 2025-01-08: document deployment steps
 - 2025-01-08: clean up unused imports
+- 2025-01-09: add opensea metadata fields

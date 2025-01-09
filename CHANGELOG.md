@@ -21,3 +21,4 @@
 - 2025-01-08: clean up unused imports
 - 2025-01-09: add opensea metadata fields
 - 2025-01-09: add events for tracking
+- 2025-01-09: add .env.example

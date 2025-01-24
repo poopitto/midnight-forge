@@ -26,3 +26,4 @@
 - 2025-01-23: clean up unused imports
 - 2025-01-24: add collection config
 - 2025-01-24: update README with setup instructions
+- 2025-01-24: configure hardhat network

@@ -28,3 +28,4 @@
 - 2025-01-24: update README with setup instructions
 - 2025-01-24: configure hardhat network
 - 2025-01-25: clean up unused imports
+- 2025-01-25: add pinata upload helper

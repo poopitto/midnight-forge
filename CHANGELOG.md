@@ -31,3 +31,4 @@
 - 2025-01-25: add pinata upload helper
 - 2025-01-25: document deployment steps
 - 2025-01-30: add collection config
+- 2025-01-30: fix nonce handling in mint

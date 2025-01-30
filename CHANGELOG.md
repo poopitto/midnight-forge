@@ -30,3 +30,4 @@
 - 2025-01-25: clean up unused imports
 - 2025-01-25: add pinata upload helper
 - 2025-01-25: document deployment steps
+- 2025-01-30: add collection config

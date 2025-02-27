@@ -35,3 +35,4 @@
 - 2025-01-30: fix nonce handling in mint
 - 2025-01-31: update contract compiler
 - 2025-02-02: add metadata generation script
+- 2025-02-27: add opensea metadata fields

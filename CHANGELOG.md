@@ -36,3 +36,4 @@
 - 2025-01-31: update contract compiler
 - 2025-02-02: add metadata generation script
 - 2025-02-27: add opensea metadata fields
+- 2025-02-27: tweak gas limits in config

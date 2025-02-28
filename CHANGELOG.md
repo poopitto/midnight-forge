@@ -39,3 +39,4 @@
 - 2025-02-27: tweak gas limits in config
 - 2025-02-28: fix royalty calculation
 - 2025-02-28: add initial project scaffold
+- 2025-02-28: update contract compiler

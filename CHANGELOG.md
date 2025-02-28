@@ -37,3 +37,4 @@
 - 2025-02-02: add metadata generation script
 - 2025-02-27: add opensea metadata fields
 - 2025-02-27: tweak gas limits in config
+- 2025-02-28: fix royalty calculation

@@ -40,3 +40,4 @@
 - 2025-02-28: fix royalty calculation
 - 2025-02-28: add initial project scaffold
 - 2025-02-28: update contract compiler
+- 2025-03-06: add tests for the allowlist

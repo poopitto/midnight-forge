@@ -43,3 +43,4 @@
 - 2025-03-06: add tests for the allowlist
 - 2025-03-06: add .env.example
 - 2025-03-06: style landing page
+- 2025-03-07: update README with setup instructions

@@ -47,3 +47,4 @@
 - 2025-03-08: add batch mint support
 - 2025-03-08: update README with setup instructions
 - 2025-03-09: configure hardhat network
+- 2025-03-24: fix royalty calculation

@@ -49,3 +49,4 @@
 - 2025-03-09: configure hardhat network
 - 2025-03-24: fix royalty calculation
 - 2025-03-26: add tests for the allowlist
+- 2025-03-28: bump dependency versions

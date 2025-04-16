@@ -53,3 +53,4 @@
 - 2025-04-14: improve error handling in deploy script
 - 2025-04-14: fix nonce handling in mint
 - 2025-04-16: update README with setup instructions
+- 2025-04-16: add collection config

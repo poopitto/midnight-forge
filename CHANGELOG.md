@@ -57,3 +57,4 @@
 - 2025-04-16: update README with setup instructions
 - 2025-04-19: add frontend skeleton
 - 2025-04-19: clean up unused imports
+- 2025-05-01: add .env.example

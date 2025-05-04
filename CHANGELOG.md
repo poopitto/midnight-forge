@@ -58,3 +58,4 @@
 - 2025-04-19: add frontend skeleton
 - 2025-04-19: clean up unused imports
 - 2025-05-01: add .env.example
+- 2025-05-04: add whitelist merkle verification
